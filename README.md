@@ -201,6 +201,7 @@ A curated list of awesome **Paper Repositories** related to **Large Language Mod
 | LLM Powered Agent | [hyp1231/awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) ![](https://img.shields.io/github/stars/hyp1231/awesome-llm-powered-agent.svg) | Collection of LLM-powered autonomous agents |  | ★★★★★ |
 | LLM Robotics | [GT-RIPL/Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) ![](https://img.shields.io/github/stars/GT-RIPL/Awesome-LLM-Robotics.svg) | Resources for LLM applications in robotics |  | ★★★★★ |
 | Embodied Agent | [zchoi/Awesome-Embodied-Agent-with-LLMs](https://github.com/zchoi/Awesome-Embodied-Agent-with-LLMs) ![](https://img.shields.io/github/stars/zchoi/Awesome-Embodied-Agent-with-LLMs.svg) | Resources for embodied agents powered by LLMs |  | ★★★★★ |
+| Embodied AI | [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) ![](https://img.shields.io/github/stars/fendouai/awesome-embodied-ai.svg) | Curated VLA, robot-learning datasets, simulation tools, and benchmark resources |  |  |
 | LLM Agents | [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) ![](https://img.shields.io/github/stars/kaushikb11/awesome-llm-agents.svg) | Comprehensive collection of LLM-based agents |  | ★★★★★ |
 | AI Agents | [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) ![](https://img.shields.io/github/stars/e2b-dev/awesome-ai-agents.svg) | A curated list of AI agents and frameworks |  | ★★★★★ |
 
