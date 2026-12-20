@@ -438,6 +438,7 @@ A curated list of awesome **Paper Repositories** related to **Large Language Mod
 | --------- | ----------- | ----------- | ---------- | --------- |
 | Awesome MCP ZH | [yzfly/Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) ![](https://img.shields.io/github/stars/yzfly/Awesome-MCP-ZH.svg) | Chinese resources for MCP |  | ★★★★★ |
 | Awesome MCP Servers | [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) ![](https://img.shields.io/github/stars/appcypher/awesome-mcp-servers.svg) | MCP server implementations for AI model interaction |  | ★★★★★ |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) | - |
 
 ---
 
